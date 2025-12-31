@@ -1,0 +1,26 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+/* Hide React Flow watermark for a cleaner demo */
+.react-flow__attribution {
+  display: none !important;
+}
+
+

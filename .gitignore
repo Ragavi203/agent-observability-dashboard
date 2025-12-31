@@ -1,0 +1,14 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Env / secrets / local DB
+backend/.env
+.env
+*.log
+backend/agent_obs.db
